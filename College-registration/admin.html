@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions dashboard | Northstar College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top">Admissions office</div>
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="crest">N</span> NORTHSTAR COLLEGE</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#instructions">Instructions</a>
+      <a href="index.html#security">Security</a>
+    </div>
+    <div id="nav-auth"></div>
+  </nav>
+  <main class="page-wrap">
+    <section class="card">
+      <div class="formhead">
+        <h2>Admissions dashboard</h2>
+        <p>Review submitted applications and record a status. Students see the update on their tracker.</p>
+      </div>
+      <div class="stat-row" id="stats"></div>
+      <div class="filterbar">
+        <input id="search" type="search" placeholder="Search name, email, or number" aria-label="Search applications">
+        <select id="filter" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option value="draft">Draft</option>
+          <option value="submitted">Submitted</option>
+          <option value="under_review">Under review</option>
+          <option value="documents_requested">Documents requested</option>
+          <option value="accepted">Accepted</option>
+          <option value="waitlisted">Waitlisted</option>
+          <option value="rejected">Rejected</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Application</th><th>Student</th><th>Program</th><th>Updated</th><th>Status</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="note" id="empty" hidden>No applications match this search.</p>
+      <div id="detail"></div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h2>Database tables</h2>
+      <p class="lead">Counts come from the records stored in this browser. Password hashes are never shown.</p>
+      <div class="stat-row" id="table-counts"></div>
+      <div id="schema"></div>
+    </section>
+  </main>
+  <footer>Northstar College • Admissions demonstration</footer>
+  <script src="js/store.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

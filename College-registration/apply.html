@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration | Northstar College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top">Admissions open for the 2026–27 academic year</div>
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="crest">N</span> NORTHSTAR COLLEGE</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#instructions">Instructions</a>
+      <a href="index.html#programs">Programs</a>
+    </div>
+    <div id="nav-auth"></div>
+  </nav>
+
+  <main class="page-wrap">
+    <section class="formbox wide" id="locked" hidden>
+      <div class="formhead">
+        <h2>Application already submitted</h2>
+        <p id="locked-text"></p>
+      </div>
+      <a class="apply" href="status.html">View status</a>
+    </section>
+
+    <section class="formbox wide" id="wizard-card" hidden>
+      <div class="formhead">
+        <h2>Student registration</h2>
+        <p id="step-count">Step 1 of 8 · Personal</p>
+      </div>
+      <div id="step-error" class="banner error" hidden></div>
+      <div id="mode-note" class="banner warn" hidden></div>
+      <ol class="wizard-steps" id="wizard-steps"></ol>
+      <form id="wizard" novalidate>
+        <div class="panel" data-step="personal">
+          <div class="formgrid">
+            <h3 class="group">Personal details</h3>
+            <div class="field"><label class="req" for="firstName">First name</label><input id="firstName" maxlength="40" autocomplete="given-name"><p class="field-error" id="firstName-error"></p></div>
+            <div class="field"><label for="middleName">Middle name</label><input id="middleName" maxlength="40" autocomplete="additional-name"><p class="field-error" id="middleName-error"></p></div>
+            <div class="field"><label class="req" for="lastName">Last name</label><input id="lastName" maxlength="40" autocomplete="family-name"><p class="field-error" id="lastName-error"></p></div>
+            <div class="field"><label class="req" for="dob">Date of birth</label><input id="dob" type="date"><p class="field-error" id="dob-error"></p></div>
+            <div class="field"><label class="req" for="gender">Gender</label><select id="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select><p class="field-error" id="gender-error"></p></div>
+            <div class="field"><label for="bloodGroup">Blood group</label><select id="bloodGroup"><option value="">Optional</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select><p class="field-error" id="bloodGroup-error"></p></div>
+            <div class="field"><label class="req" for="nationality">Nationality</label><input id="nationality" maxlength="40" value="India"><p class="field-error" id="nationality-error"></p></div>
+            <div class="field"><label class="req" for="category">Category</label><select id="category"><option value="">Select</option><option>General</option><option>OBC</option><option>SC</option><option>ST</option><option>EWS</option></select><p class="field-error" id="category-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="contact" hidden>
+          <div class="formgrid">
+            <h3 class="group">Contact and address</h3>
+            <div class="field"><label for="email">Email address</label><input id="email" type="email" readonly></div>
+            <div class="field"><label class="req" for="mobile">Mobile number</label><input id="mobile" inputmode="numeric" maxlength="14" placeholder="9876543210"><p class="field-error" id="mobile-error"></p></div>
+            <div class="field"><label for="altPhone">Alternate mobile</label><input id="altPhone" inputmode="numeric" maxlength="14"><p class="field-error" id="altPhone-error"></p></div>
+            <div class="field full"><label class="req" for="address1">Street address</label><input id="address1" maxlength="120" placeholder="House no., street, area"><p class="field-error" id="address1-error"></p></div>
+            <div class="field full"><label for="address2">Address line 2</label><input id="address2" maxlength="120"><p class="field-error" id="address2-error"></p></div>
+            <div class="field"><label class="req" for="city">City</label><input id="city" maxlength="40"><p class="field-error" id="city-error"></p></div>
+            <div class="field"><label class="req" for="state">State or union territory</label>
+              <select id="state">
+                <option value="">Select</option>
+                <option>Andaman and Nicobar Islands</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chandigarh</option><option>Chhattisgarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Lakshadweep</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Puducherry</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option>
+              </select>
+              <p class="field-error" id="state-error"></p>
+            </div>
+            <div class="field"><label class="req" for="pin">PIN code</label><input id="pin" inputmode="numeric" maxlength="6" placeholder="600001"><p class="field-error" id="pin-error"></p></div>
+            <div class="field"><label class="req" for="country">Country</label><input id="country" maxlength="40" value="India"><p class="field-error" id="country-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="guardian" hidden>
+          <div class="formgrid">
+            <h3 class="group">Parent or guardian</h3>
+            <div class="field"><label class="req" for="guardianName">Full name</label><input id="guardianName" maxlength="60"><p class="field-error" id="guardianName-error"></p></div>
+            <div class="field"><label class="req" for="guardianRelation">Relationship</label><select id="guardianRelation"><option value="">Select</option><option>Parent</option><option>Guardian</option><option>Grandparent</option><option>Sibling</option><option>Relative</option><option>Friend</option><option>Other</option></select><p class="field-error" id="guardianRelation-error"></p></div>
+            <div class="field"><label class="req" for="guardianOccupation">Occupation</label><input id="guardianOccupation" maxlength="60"><p class="field-error" id="guardianOccupation-error"></p></div>
+            <div class="field"><label class="req" for="guardianPhone">Mobile number</label><input id="guardianPhone" inputmode="numeric" maxlength="14"><p class="field-error" id="guardianPhone-error"></p></div>
+            <div class="field full"><label for="guardianEmail">Email</label><input id="guardianEmail" type="email" maxlength="120"><p class="field-error" id="guardianEmail-error"></p></div>
+            <h3 class="group">Emergency contact</h3>
+            <div class="field full"><label class="checkline"><input id="sameEmergency" type="checkbox"> This is the same as the parent or guardian</label></div>
+            <div class="field"><label class="req" for="emergencyName">Full name</label><input id="emergencyName" maxlength="60"><p class="field-error" id="emergencyName-error"></p></div>
+            <div class="field"><label class="req" for="emergencyRelation">Relationship</label><select id="emergencyRelation"><option value="">Select</option><option>Parent</option><option>Guardian</option><option>Grandparent</option><option>Sibling</option><option>Relative</option><option>Friend</option><option>Other</option></select><p class="field-error" id="emergencyRelation-error"></p></div>
+            <div class="field"><label class="req" for="emergencyPhone">Mobile number</label><input id="emergencyPhone" inputmode="numeric" maxlength="14"><p class="field-error" id="emergencyPhone-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="academic" hidden>
+          <div class="formgrid">
+            <h3 class="group">Academic record and program</h3>
+            <div class="field"><label class="req" for="qualification">Highest qualification</label><select id="qualification"><option value="">Select</option><option>12th</option><option>Diploma</option><option>Undergraduate</option></select><p class="field-error" id="qualification-error"></p></div>
+            <div class="field"><label class="req" for="stream">Stream</label><select id="stream"><option value="">Select</option><option>Science</option><option>Commerce</option><option>Arts</option><option>Vocational</option><option>Other</option></select><p class="field-error" id="stream-error"></p></div>
+            <div class="field"><label class="req" for="board">Board or university</label><input id="board" maxlength="80"><p class="field-error" id="board-error"></p></div>
+            <div class="field"><label class="req" for="institution">School or college</label><input id="institution" maxlength="80"><p class="field-error" id="institution-error"></p></div>
+            <div class="field"><label class="req" for="passYear">Year of completion</label><input id="passYear" inputmode="numeric" maxlength="4" placeholder="2026"><p class="field-error" id="passYear-error"></p></div>
+            <div class="field"><label class="req" for="percentage">Percentage</label><input id="percentage" inputmode="decimal" maxlength="6" placeholder="82.5"><p class="hint" id="percentage-hint"></p><p class="field-error" id="percentage-error"></p></div>
+            <div class="field"><label class="req" for="program">First preference</label><select id="program"><option value="">Select</option><option>B.Sc. Computer Science</option><option>B.C.A.</option><option>B.Com. Commerce</option><option>B.B.A.</option><option>B.Sc. Life Sciences</option></select><p class="field-error" id="program-error"></p></div>
+            <div class="field"><label for="program2">Second preference</label><select id="program2"><option value="">No second preference</option><option>B.Sc. Computer Science</option><option>B.C.A.</option><option>B.Com. Commerce</option><option>B.B.A.</option><option>B.Sc. Life Sciences</option></select><p class="field-error" id="program2-error"></p></div>
+            <div class="field"><label class="req" for="intake">Intake</label><select id="intake"><option value="">Select</option><option>2026–27</option><option>2027–28</option></select><p class="field-error" id="intake-error"></p></div>
+            <div class="field"><label class="req" for="campus">Campus</label><select id="campus"><option value="">Select</option><option>Harbor Campus</option><option>City Campus</option></select><p class="field-error" id="campus-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="addons" hidden>
+          <div class="formgrid">
+            <h3 class="group">Optional campus add-ons</h3>
+            <div class="field"><label class="req" for="hostel">Hostel</label><select id="hostel"><option value="">Select</option><option value="no">No hostel</option><option value="shared">Yes — shared room</option><option value="single">Yes — single room</option></select><p class="field-error" id="hostel-error"></p></div>
+            <div class="field"><label class="req" for="transport">Transport</label><select id="transport"><option value="">Select</option><option value="none">No transport</option><option value="central">Route 1 — Central</option><option value="airport">Route 2 — Airport</option><option value="harbour">Route 3 — Harbour</option></select><p class="field-error" id="transport-error"></p></div>
+            <div class="field full"><label class="checkline"><input id="scholarship" type="checkbox"> I want to be considered for a scholarship</label></div>
+            <div class="field full">
+              <label>Campus activities</label>
+              <div class="checks">
+                <label><input type="checkbox" id="act-sports" value="sports"> Sports</label>
+                <label><input type="checkbox" id="act-arts" value="arts"> Arts</label>
+                <label><input type="checkbox" id="act-nss" value="nss"> NSS</label>
+                <label><input type="checkbox" id="act-coding" value="coding"> Coding club</label>
+              </div>
+              <p class="field-error" id="activities-error"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="documents" hidden>
+          <div class="formgrid">
+            <h3 class="group">Required documents</h3>
+            <div class="field full"><p class="hint">Accepted files are checked on this device. The application stores the file name, type, and size. Each file must be 2 MB or smaller.</p></div>
+            <div class="field"><label class="req" for="photo">Passport-size photograph</label><input id="photo" data-doc="photo" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png"><p class="hint">JPG or PNG</p><p class="file-meta" id="photo-meta"></p><p class="field-error" id="photo-error"></p></div>
+            <div class="field"><label class="req" for="idProof">Government photo identity proof</label><input id="idProof" data-doc="idProof" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><p class="hint">PDF, JPG, or PNG</p><p class="file-meta" id="idProof-meta"></p><p class="field-error" id="idProof-error"></p></div>
+            <div class="field"><label class="req" for="marksheet">Latest mark sheet</label><input id="marksheet" data-doc="marksheet" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><p class="hint">PDF, JPG, or PNG</p><p class="file-meta" id="marksheet-meta"></p><p class="field-error" id="marksheet-error"></p></div>
+            <div class="field"><label class="req" for="signature">Signature</label><input id="signature" data-doc="signature" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png"><p class="hint">JPG or PNG</p><p class="file-meta" id="signature-meta"></p><p class="field-error" id="signature-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="consent" hidden>
+          <div class="formgrid">
+            <h3 class="group">Consent and declaration</h3>
+            <div class="field full"><label class="checkline"><input id="declare" type="checkbox"> I declare that the information and documents I have given are true and complete. I understand that an offer can be withdrawn if any part is false.</label><p class="field-error" id="declare-error"></p></div>
+            <div class="field full"><label class="checkline"><input id="privacy" type="checkbox"> I consent to Northstar College using these details to review my application, contact me about it, and keep the admissions record.</label><p class="field-error" id="privacy-error"></p></div>
+            <div class="field full"><label class="checkline"><input id="updates" type="checkbox"> Send me optional updates about scholarships and campus life.</label></div>
+            <div class="field"><label class="req" for="signatureName">Type your first and last name</label><input id="signatureName" maxlength="80" autocomplete="name"><p class="hint">This is your signature on the declaration.</p><p class="field-error" id="signatureName-error"></p></div>
+          </div>
+        </div>
+
+        <div class="panel" data-step="review" hidden>
+          <h3 class="group">Review and submit</h3>
+          <p class="hint">Check the details below. Use the steps to go back and change a draft.</p>
+          <dl class="summary" id="review"></dl>
+        </div>
+      </form>
+      <div class="actions">
+        <button class="ghost" type="button" id="back">Back</button>
+        <div class="right">
+          <button class="ghost" type="button" id="save">Save draft</button>
+          <button class="submit" type="button" id="next">Continue</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="toast" class="toast" hidden></div>
+  <footer>Northstar College • Admissions demonstration</footer>
+  <script src="js/store.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/apply.js"></script>
+</body>
+</html>

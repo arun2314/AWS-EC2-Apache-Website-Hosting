@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northstar College | Admissions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top">Admissions open for the 2026–27 academic year</div>
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="crest">N</span> NORTHSTAR COLLEGE</a>
+    <div class="links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#instructions">Instructions</a>
+      <a href="#programs">Programs</a>
+    </div>
+    <div id="nav-auth"></div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Learn • Lead • Make a difference</div>
+        <h1>Begin your Northstar application.</h1>
+        <p>Create an account, complete the registration in steps, upload the required documents, and follow your application from submission to a decision.</p>
+        <div class="hero-actions">
+          <a class="apply" href="login.html#signup">Create account</a>
+          <a class="ghost-light" href="#instructions">Read instructions</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="eyebrow">How admissions works</div>
+        <ol>
+          <li><span class="num">1</span><div><strong>Create a student account</strong>Use an email you can open and a password you have not used elsewhere.</div></li>
+          <li><span class="num">2</span><div><strong>Complete the registration</strong>Personal, family, academic, and campus details. A draft is saved on this device.</div></li>
+          <li><span class="num">3</span><div><strong>Upload documents</strong>Photo, identity proof, mark sheet, and signature. Each file is checked before it is accepted.</div></li>
+          <li><span class="num">4</span><div><strong>Track the decision</strong>Admissions reviews the file and updates the status you can see after sign-in.</div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro" id="about">
+      <div>
+        <h2>Welcome to Northstar College</h2>
+        <p>Harbor Campus and City Campus offer undergraduate programs with small classes, practical work, and an admissions team that reads every complete application.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>5</strong><span>Undergraduate programs</span></div>
+        <div class="stat"><strong>2</strong><span>Campuses</span></div>
+        <div class="stat"><strong>16+</strong><span>Minimum age to apply</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <h2>Programs</h2>
+      <p class="lead">Choose a first preference in the application. A second preference is optional.</p>
+      <div class="programs">
+        <button class="stat program-pick" type="button" data-program="B.Sc. Computer Science"><strong>CS</strong><span>B.Sc. Computer Science</span><em>Apply</em></button>
+        <button class="stat program-pick" type="button" data-program="B.C.A."><strong>CA</strong><span>B.C.A.</span><em>Apply</em></button>
+        <button class="stat program-pick" type="button" data-program="B.Com. Commerce"><strong>CM</strong><span>B.Com. Commerce</span><em>Apply</em></button>
+        <button class="stat program-pick" type="button" data-program="B.B.A."><strong>BA</strong><span>B.B.A.</span><em>Apply</em></button>
+        <button class="stat program-pick" type="button" data-program="B.Sc. Life Sciences"><strong>LS</strong><span>B.Sc. Life Sciences</span><em>Apply</em></button>
+      </div>
+    </section>
+
+    <section class="section" id="instructions">
+      <h2>Before you start</h2>
+      <p class="lead">Keep these details with you. You can leave a draft and return with the same account on this browser.</p>
+      <div class="split">
+        <article class="card" id="documents">
+          <h3>Required files</h3>
+          <ul>
+            <li>Passport-size photograph, JPG or PNG</li>
+            <li>Government photo identity proof, PDF, JPG, or PNG</li>
+            <li>Latest mark sheet or transcript, PDF, JPG, or PNG</li>
+            <li>Signature on a plain background, JPG or PNG</li>
+          </ul>
+        </article>
+        <article class="card" id="rules">
+          <h3>File and input rules</h3>
+          <ul>
+            <li>Each file must be 2 MB or smaller and use the type listed for that document.</li>
+            <li>Mobile numbers are 10 digits and start with 6, 7, 8, or 9.</li>
+            <li>PIN codes are 6 digits. Applicants must be 16 to 80 years old.</li>
+            <li>Passwords need 8 or more characters, with an uppercase letter, a lowercase letter, and a number.</li>
+            <li>The declaration and privacy consent are required. Type your first and last name to sign.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="security">
+      <h2>Security and records</h2>
+      <p class="lead">This demonstration keeps admissions data in your browser so you can try the full flow without sending personal information to a server.</p>
+      <div class="split">
+        <article class="card">
+          <h3>Database tables</h3>
+          <ul>
+            <li><strong>users</strong> — student and staff accounts. Passwords are stored only as salted hashes.</li>
+            <li><strong>applications</strong> — one registration per student, including drafts.</li>
+            <li><strong>documents</strong> — file name, type, and size after a file passes the checks. The file itself is not kept.</li>
+            <li><strong>status_events</strong> — each status change, with the time and a short note.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Security</h3>
+          <ul>
+            <li>Students can open only their own application. Staff sign-in cannot be created from the sign-up form.</li>
+            <li>Five incorrect passwords pause further attempts for 30 seconds.</li>
+            <li>A session ends after 8 hours, or when you sign out.</li>
+            <li>A live college system would keep these tables on a secured server and use HTTPS.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div>
+        <h2>Ready to register?</h2>
+        <p>The admissions office reviews submitted applications from the staff dashboard and posts the result on your status page.</p>
+      </div>
+      <a class="apply" href="login.html#signup">Start registration</a>
+    </section>
+  </main>
+
+  <footer>Northstar College • Admissions demonstration • <a href="login.html">Student and staff sign in</a></footer>
+  <script src="js/store.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
