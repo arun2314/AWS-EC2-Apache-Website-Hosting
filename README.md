@@ -74,5 +74,3 @@ Apache test page appears	Include `/college/` at the end of the URL.
 GitHub and cleanup
 Add the website source folder and this README to the repository. Keep private keys, credentials and student data out of Git. For deployment evidence, include a screenshot of the homepage and the terminal checks.
 Stop the demo instance when idle. Storage may still incur charges. After a stop and start, check the current public IPv4 address before testing again.
-Author
-Arun Kumar
